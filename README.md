@@ -1,134 +1,41 @@
+MailFlow AI – Automated Email Management System
 
-# Automated Email System
+📌 Project Overview
 
-## Project Overview
+MailFlow AI is an automated email management application designed to simplify email composition and delivery. The system helps users generate email content based on their requirements and automate the email-sending process. It aims to reduce manual effort, improve communication efficiency, and streamline email workflows.
 
-The Automated Email System is a Python-based application
-that automates individual and bulk email communication.
+🎯 Project Objectives
 
-It supports Excel-based recipient management, email
-validation, HTML templates, file attachments, scheduling,
-error logging, and analytics.
+Automate email composition and delivery.
 
-## Features
+Generate email content based on user instructions.
 
-- Individual email sending using Gmail SMTP
-- Bulk email sending
-- Excel recipient management
-- Email address validation
-- Personalized email messages
-- HTML email templates
-- PDF and file attachments
-- Automated email scheduling
-- Logging and error handling
-- CSV email reports
-- Streamlit analytics dashboard
+Reduce repetitive manual email-writing tasks.
 
-## Technologies Used
+Simplify email communication workflows.
 
-- Python
-- Pandas
-- OpenPyXL
-- SMTP
-- Python-dotenv
-- Schedule
-- Streamlit
-- Matplotlib
+Improve productivity through email automation.
 
-## Project Structure
+✨ Key Features
 
-```text
-AutomatedEmailSystem/
-├── config/
-├── data/
-├── logs/
-├── reports/
-├── templates/
-├── attachments/
-├── email_sender.py
-├── email_validator.py
-├── bulk_email.py
-├── scheduler.py
-├── logger.py
-├── dashboard.py
-└── requirements.txt
-```
+Email Generation: Generate email content based on user-provided instructions.
 
-## Installation
+Automated Email Sending: Send emails through an integrated email service.
 
-Clone the repository:
+Email Customization: Allow users to customize recipients, subjects, and message content.
 
-```bash
-git clone YOUR_REPOSITORY_URL
-```
+User Interface: Provide an interface for composing and managing emails.
 
-Navigate into the project:
+Workflow Automation: Reduce repetitive email-related tasks.
 
-```bash
-cd AutomatedEmailSystem
-```
+🛠️ Technologies Used
 
-Install dependencies:
+Programming Language: Python
 
-```bash
-pip install -r requirements.txt
-```
+Artificial Intelligence: [Actual LLM/API or AI technology used]
 
-## Configuration
+Email Integration: SMTP
 
-Create `config/.env`:
+Frontend / Dashboard: [Actual framework used]
 
-```env
-EMAIL_ADDRESS=your_email@gmail.com
-EMAIL_PASSWORD=your_gmail_app_password
-```
-
-Use a Gmail App Password instead of your normal
-Gmail account password.
-
-## Execution
-
-Run individual email testing:
-
-```bash
-python test_email.py
-```
-
-Run bulk email sending:
-
-```bash
-python bulk_email.py
-```
-
-Run scheduled email automation:
-
-```bash
-python scheduler.py
-```
-
-Launch the analytics dashboard:
-
-```bash
-streamlit run dashboard.py
-```
-
-## Analytics
-
-The Streamlit dashboard displays:
-
-- Total emails
-- Successful emails
-- Failed emails
-- Skipped emails
-- Email success rate
-- Email status distribution
-
-## Security
-
-- Credentials are stored in environment variables.
-- The `.env` file is excluded from Git.
-- Recipient information and generated reports are excluded.
-
-## Author
-
-Your Name
+Development Tools: VS Code, Git, GitHub
